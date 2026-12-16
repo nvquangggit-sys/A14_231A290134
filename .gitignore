@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+gradle/gradle-daemon-jvm.properties
+
+# --- Lab A14: bí mật ký ứng dụng — TUYỆT ĐỐI không đưa lên Git ---
+keystore.properties
+*.jks
+*.keystore
+
+# Bản đồ giải mã do dòng "-printmapping mapping.txt" sinh thêm ở app/;
+# bản chính thức nằm ở app/build/outputs/mapping/release/mapping.txt và
+# được đính kèm GitHub Release (không commit tệp 17 MB vào repo).
+app/mapping.txt

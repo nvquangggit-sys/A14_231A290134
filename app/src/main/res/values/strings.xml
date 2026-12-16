@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A14 Quản lý SV – 231A290134</string>
+    <string name="title_ngan">Quản lý sinh viên</string>
+    <string name="toolbar_subtitle">A14 · 231A290134</string>
+
+    <!-- Danh sách -->
+    <string name="dang_tai">Đang tải…</string>
+    <string name="chua_co_du_lieu">Chưa có sinh viên nào.\nBấm nút + để thêm.</string>
+    <string name="khong_tim_thay">Không tìm thấy sinh viên nào khớp từ khóa.</string>
+    <string name="thong_ke">%1$d sinh viên · ĐTB %2$s · Đạt %3$d · Cao nhất %4$s · Thùng rác %5$d</string>
+
+    <!-- Menu -->
+    <string name="tim_kiem">Tìm kiếm</string>
+    <string name="goi_y_tim">Tìm theo tên, mã SV hoặc lớp…</string>
+    <string name="sap_xep">Sắp xếp</string>
+    <string name="sx_theo_ten">Theo họ tên (A→Z)</string>
+    <string name="sx_theo_diem">Theo điểm (cao→thấp)</string>
+    <string name="sx_theo_ma">Theo mã sinh viên</string>
+    <string name="thung_rac">Thùng rác</string>
+    <string name="thung_rac_co_so">Thùng rác (%1$d)</string>
+    <string name="xuat_csv">Xuất danh sách ra CSV</string>
+    <string name="xoa_het">Xóa toàn bộ danh sách</string>
+    <string name="tinh_diem_nhanh">Tính điểm nhanh (A14)</string>
+
+    <!-- Hộp thoại -->
+    <string name="hoi_xoa_tieu_de">Xóa sinh viên?</string>
+    <string name="hoi_xoa_noi_dung">Chuyển \"%1$s\" vào thùng rác? Có thể hoàn tác ngay sau đó.</string>
+    <string name="hoi_xoa_het_tieu_de">Xóa toàn bộ?</string>
+    <string name="hoi_xoa_het_noi_dung">Chuyển %1$d sinh viên đang hiển thị vào thùng rác? Có thể hoàn tác ngay sau đó.</string>
+    <string name="huy">Hủy</string>
+    <string name="xoa">Xóa</string>
+    <string name="xoa_het_nut">Xóa hết</string>
+
+    <!-- Thông báo -->
+    <string name="da_luu">Đã lưu</string>
+    <string name="da_xoa">Đã xóa %1$s</string>
+    <string name="da_xoa_n">Đã xóa %1$d dòng</string>
+    <string name="hoan_tac">Hoàn tác</string>
+    <string name="khong_co_gi_de_xoa">Danh sách đang trống</string>
+
+    <!-- Màn hình nhập -->
+    <string name="tieu_de_them">Thêm sinh viên</string>
+    <string name="tieu_de_sua">Sửa thông tin</string>
+    <string name="form_phu">Kiểm tra ba lớp: giao diện · ValidateUtil (JUnit) · ràng buộc CSDL</string>
+    <string name="nut_them">Thêm</string>
+    <string name="nut_cap_nhat">Cập nhật</string>
+    <string name="nhan_ma_sv">Mã sinh viên *</string>
+    <string name="nhan_ho_ten">Họ và tên *</string>
+    <string name="nhan_lop">Lớp</string>
+    <string name="nhan_diem">Điểm trung bình (0–10) *</string>
+    <string name="nhan_email">Email</string>
+    <string name="hint_ma_sv">2312900001</string>
+    <string name="hint_ho_ten">Nguyễn Văn A</string>
+    <string name="hint_lop">CNTT K22</string>
+    <string name="hint_diem">8.5</string>
+    <string name="hint_email">a.nv@vhu.edu.vn</string>
+
+    <!-- Lỗi (luật kiểm tra nằm trong ValidateUtil; các chuỗi dưới đây dùng ở FormActivity) -->
+    <string name="loi_ma_trung">Mã sinh viên này đã tồn tại</string>
+    <string name="loi_ma_trung_thung_rac">Mã này đang nằm trong thùng rác — khôi phục hoặc xóa vĩnh viễn trước</string>
+    <string name="loi_khong_con">Bản ghi không còn trong cơ sở dữ liệu</string>
+    <string name="loi_het_bo_nho">Bộ nhớ đầy — không ghi được dữ liệu, hãy giải phóng bớt bộ nhớ rồi thử lại</string>
+
+    <!-- Thùng rác -->
+    <string name="khoi_phuc">Khôi phục</string>
+    <string name="xoa_vinh_vien">Xóa vĩnh viễn</string>
+    <string name="thung_rac_thong_ke">%1$d mục đang chờ xử lý · xóa mềm (da_xoa = 1)</string>
+    <string name="thung_rac_trong">Thùng rác trống.\nCác sinh viên bị xóa sẽ xuất hiện ở đây.</string>
+    <string name="da_khoi_phuc">Đã khôi phục %1$s</string>
+    <string name="hoi_xoa_vinh_vien_tieu_de">Xóa vĩnh viễn?</string>
+    <string name="hoi_xoa_vinh_vien_noi_dung">Xóa \"%1$s\" khỏi cơ sở dữ liệu? Thao tác này không thể hoàn tác.</string>
+    <string name="da_xoa_vinh_vien">Đã xóa vĩnh viễn %1$s</string>
+    <string name="hoi_don_tieu_de">Dọn sạch thùng rác?</string>
+    <string name="hoi_don_noi_dung">Xóa vĩnh viễn %1$d mục. Thao tác này không thể hoàn tác.</string>
+    <string name="don_sach">Dọn sạch</string>
+    <string name="don_thung_rac">Dọn sạch thùng rác</string>
+    <string name="da_don">Đã dọn %1$d mục khỏi thùng rác</string>
+
+    <!-- CSV -->
+    <string name="csv_xong_tieu_de">Đã xuất CSV</string>
+    <string name="csv_xong_noi_dung">Đã ghi %1$d dòng vào tệp:\n%2$s</string>
+    <string name="csv_loi">Xuất CSV thất bại: %1$s</string>
+    <string name="khong_co_gi_de_xuat">Danh sách đang trống</string>
+    <string name="dong">Đóng</string>
+
+    <!-- Màn hình nhỏ "Tính điểm nhanh" (Phần 3 hướng dẫn A14) -->
+    <string name="tinh_diem_tieu_de">A14 Tính điểm – 231A290134</string>
+    <string name="tinh_diem_mo_ta">Nhập các điểm thành phần, cách nhau bằng dấu phẩy hoặc khoảng trắng.</string>
+    <string name="hint_nhap_diem">8.5 7 9.25 4</string>
+    <string name="nut_tinh">Tính</string>
+    <string name="chua_tinh">Kết quả sẽ hiện ở đây.</string>
+    <string name="chua_nhap">Bạn chưa nhập điểm nào.</string>
+    <string name="khong_co_so_hop_le">Không đọc được số nào từ chuỗi đã nhập.</string>
+    <string name="trung_binh">Trung bình</string>
+    <string name="xep_loai">Xếp loại</string>
+    <string name="ti_le_dat">Tỉ lệ đạt</string>
+    <string name="loi_du_lieu">Lỗi dữ liệu: %1$s</string>
+    <string name="phien_ban">Phiên bản %1$s (%2$d)</string>
+</resources>

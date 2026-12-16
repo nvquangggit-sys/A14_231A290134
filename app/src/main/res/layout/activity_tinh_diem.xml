@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/activity_tinh_diem.xml – màn hình nhỏ "Tính điểm nhanh" (Phần 3 hướng dẫn A14) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="@string/tinh_diem_tieu_de"
+        android:textColor="#0F2A3F"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp"
+        android:text="@string/tinh_diem_mo_ta"
+        android:textColor="#5B6770"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/edtDiem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_nhap_diem"
+        android:importantForAutofill="no"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/btnTinh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/nut_tinh" />
+
+    <TextView
+        android:id="@+id/tvKetQua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="#F1F5F8"
+        android:lineSpacingExtra="4dp"
+        android:padding="16dp"
+        android:text="@string/chua_tinh"
+        android:textColor="#1F2933"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvPhienBan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="#5B6770"
+        android:textSize="12sp" />
+
+</LinearLayout>

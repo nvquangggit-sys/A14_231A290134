@@ -1,0 +1,4 @@
+// Plugin Android Gradle — cùng phiên bản với A12/A13 để không tải lại.
+plugins {
+    id 'com.android.application' version '9.3.3' apply false
+}
