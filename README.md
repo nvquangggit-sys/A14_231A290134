@@ -98,7 +98,7 @@ tức đúng đoạn mã bấm nút **Thêm**.
 
 ### 6. Kiểm thử thủ công 10 tình huống
 
-Bảng đầy đủ nằm trong báo cáo (mục 6). Tóm tắt: thêm hợp lệ, mã trùng, điểm sai kiểu
+Bảng đầy đủ nằm trong báo cáo (mục 7). Tóm tắt: thêm hợp lệ, mã trùng, điểm sai kiểu
 (`tám`), sửa tên → tắt hẳn ứng dụng → mở lại vẫn còn, xóa và **Hoàn tác**, tìm `Nguyễn`,
 xoay máy khi đang lọc, **đầy bộ nhớ** (bắt `SQLiteFullException`, hiện thông báo, không
 crash), bản release lặp lại đúng các bước 1–5, và **cài đè v1.1 lên v1.0 vẫn giữ dữ liệu**.
