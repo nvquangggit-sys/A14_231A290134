@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" tests="30" skipped="0" failures="0" errors="0" timestamp="2026-12-15T18:14:10.553Z" hostname="KAYY" time="0.016">
+<testsuite name="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" tests="30" skipped="0" failures="0" errors="0" timestamp="2026-12-16T08:44:13.174Z" hostname="KAYY" time="0.026">
   <properties/>
-  <testcase name="diem_bien0Va10_hopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.002"/>
+  <testcase name="diem_bien0Va10_hopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <testcase name="email_khongCoKyTuTruocA_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
-  <testcase name="docDiem_dauPhay_traVeDungSo" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="diem_dauPhayThapPhan_chapNhan" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
+  <testcase name="docDiem_dauPhay_traVeDungSo" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="diem_dauPhayThapPhan_chapNhan" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <testcase name="diem_nullHoacRong_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <testcase name="email_coKhoangTrangBenTrong_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="hoTen_motTu_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
+  <testcase name="hoTen_motTu_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <testcase name="diem_am_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
-  <testcase name="diem_NaN_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="email_coKhoangTrangHaiDau_vanHopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
-  <testcase name="diem_lonHonMuoi_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="diem_khongPhaiSo_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="email_boTrong_chapNhan" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
+  <testcase name="diem_NaN_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="email_coKhoangTrangHaiDau_vanHopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
+  <testcase name="diem_lonHonMuoi_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="diem_khongPhaiSo_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="email_boTrong_chapNhan" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <testcase name="email_haiKyTuA_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <testcase name="maSv_coKhoangTrangHaiDau_vanHopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
   <testcase name="hoTen_nhieuKhoangTrangGiua_vanHopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
@@ -21,16 +21,16 @@
   <testcase name="email_dungDinhDang_hopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
   <testcase name="hoTen_coChuSo_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <testcase name="maSv_thieuMotChuSo_baoLoiDoDai" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="email_mienBatDauHoacKetThucBangCham_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="email_mienBatDauHoacKetThucBangCham_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
   <testcase name="hoTen_haiTu_hopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
   <testcase name="email_thieuCham_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="maSv_rongHoacToanKhoangTrang_baoLoiTrong" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
-  <testcase name="diem_voCuc_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="maSv_null_baoLoiTrong" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="maSv_dungMuoiChuSo_hopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
-  <testcase name="maSv_coChuCai_baoLoiKyTu" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
-  <testcase name="docDiem_khongPhaiSo_nemNumberFormatException" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
-  <testcase name="maSv_thuaMotChuSo_baoLoiDoDai" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
+  <testcase name="maSv_rongHoacToanKhoangTrang_baoLoiTrong" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
+  <testcase name="diem_voCuc_baoLoi" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="maSv_null_baoLoiTrong" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="maSv_dungMuoiChuSo_hopLe" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.0"/>
+  <testcase name="maSv_coChuCai_baoLoiKyTu" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
+  <testcase name="docDiem_khongPhaiSo_nemNumberFormatException" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.002"/>
+  <testcase name="maSv_thuaMotChuSo_baoLoiDoDai" classname="vn.edu.vhu.ltdd.a14test.ValidateUtilTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

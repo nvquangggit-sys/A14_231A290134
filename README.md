@@ -90,11 +90,12 @@ R8 tiết kiệm **3.234.568 B (57,58 %)** so với bản release không R8 và 
 stack trace; logcat của bản release cho thấy khung gọi đã bị đổi tên:
 
 ```
-at qk.onClick(r8-map-id-0597...:646)
+at qk.onClick(r8-map-id-059759d80763f6e7…:646)
 ```
 
-`mapping.txt` ghi `vn.edu.vhu.ltdd.a14test.FormActivity$$ExternalSyntheticLambda1 -> qk`,
-tức đúng đoạn mã bấm nút **Thêm**.
+`mapping.txt` ghi `vn.edu.vhu.ltdd.a14test.FormActivity$$ExternalSyntheticLambda1 -> qk:` cùng
+hai dòng `lambda$onCreate$1(android.view.View):92 -> onClick` và `luu():116:116 -> onClick`,
+tức đúng đoạn mã bấm nút **Thêm** (`btnLuu.setOnClickListener(v -> luu())`, dòng 92).
 
 ### 6. Kiểm thử thủ công 10 tình huống
 
@@ -105,9 +106,11 @@ crash), bản release lặp lại đúng các bước 1–5, và **cài đè v1.
 
 Hai lỗi thật đã tìm ra và sửa trong quá trình làm A14:
 
-1. **Xoay máy mất từ khóa tìm kiếm** — `SearchView.onActionViewExpanded()` xóa chữ và
-   kích hoạt listener, listener này xóa `tuKhoa` trước khi chuỗi được khôi phục. Sửa bằng
-   cách chốt `final String tuKhoaKhoiPhuc = tuKhoa;` rồi `sv.setQuery(tuKhoaKhoiPhuc, false)`.
+1. **Xoay máy mất từ khóa tìm kiếm** — `MenuItem.expandActionView()` (`mTim.expandActionView()`)
+   xóa trắng ô tìm và phát sự kiện tới listener, listener này gán `tuKhoa = ""` trước khi chuỗi
+   được khôi phục. Sửa bằng cách chép `final String tuKhoaKhoiPhuc = tuKhoa;`, bật cờ
+   `dangKhoiPhuc` để listener bỏ qua sự kiện trong lúc mở ô tìm, rồi gọi
+   `sv.setQuery(tuKhoaKhoiPhuc, false)`.
 2. **Máy đầy bộ nhớ báo sai "Mã sinh viên này đã tồn tại"** — `db.insert()` nuốt
    `SQLiteFullException` và trả `-1`, trùng với mã lỗi "trùng khóa". Sửa bằng
    `db.insertOrThrow(...)`, chỉ bắt `SQLiteConstraintException`.

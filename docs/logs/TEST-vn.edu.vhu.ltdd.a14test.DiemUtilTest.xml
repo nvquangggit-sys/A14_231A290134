@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="vn.edu.vhu.ltdd.a14test.DiemUtilTest" tests="27" skipped="0" failures="0" errors="0" timestamp="2026-12-15T18:14:10.514Z" hostname="KAYY" time="0.028">
+<testsuite name="vn.edu.vhu.ltdd.a14test.DiemUtilTest" tests="27" skipped="0" failures="0" errors="0" timestamp="2026-12-16T08:44:13.122Z" hostname="KAYY" time="0.036">
   <properties/>
-  <testcase name="demDat_danhSachNull_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.002"/>
+  <testcase name="demDat_danhSachNull_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.003"/>
   <testcase name="trungBinh_bonDiemTrongSoBangNhau_lamTronHaiChuSo" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
-  <testcase name="diemCaoNhat_dsThuong_traVeMax" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
-  <testcase name="diemCaoNhat_dsRongHoacNull_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
-  <testcase name="trungBinh_trongSoKhongCong1_vanChiaDung" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="diemCaoNhat_dsThuong_traVeMax" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
+  <testcase name="diemCaoNhat_dsRongHoacNull_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="trungBinh_trongSoKhongCong1_vanChiaDung" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
   <testcase name="tiLeDat_batHetChiaNguyen" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
-  <testcase name="trungBinh_tongTrongSoBang0_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.002"/>
+  <testcase name="trungBinh_tongTrongSoBang0_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.004"/>
   <testcase name="xepLoai_ngoaiKhoang_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.003"/>
   <testcase name="demDat_coNullTrongDanhSach_boQuaNull" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
   <testcase name="trungBinh_danhSachThatTrongMainActivity_bonSinhVien" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
   <testcase name="trungBinh_truongHopThuong_tinhDung" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
   <testcase name="diemCaoNhat_coNull_boQuaNull" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
-  <testcase name="trungBinh_mangRong_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="trungBinh_mangRong_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
   <testcase name="trungBinh_khacDoDai_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
-  <testcase name="tiLeDat_tatCaDeuDat_traVe100" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
-  <testcase name="demDat_dungBien5_tinhLaDat" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
-  <testcase name="xepLoai_tungMoc_dungNhan" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="tiLeDat_tatCaDeuDat_traVe100" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
+  <testcase name="demDat_dungBien5_tinhLaDat" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="xepLoai_tungMoc_dungNhan" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
   <testcase name="trungBinh_dsRongHoacNull_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
   <testcase name="trungBinh_mangNull_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
-  <testcase name="demDat_danhSachRong_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="demDat_danhSachRong_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
   <testcase name="trungBinh_coNull_boQuaNull" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
   <testcase name="tiLeDat_bonDiemMau_traVe75" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
   <testcase name="tiLeDat_danhSachRong_traVe0KhongChiaCho0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
-  <testcase name="xepLoai_NaN_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
-  <testcase name="tiLeDat_coNull_vanChiaChoTongSoPhanTu" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="xepLoai_NaN_nemNgoaiLe" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
+  <testcase name="tiLeDat_coNull_vanChiaChoTongSoPhanTu" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
   <testcase name="diemCaoNhat_moiDiemDeu0_traVe0" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
-  <testcase name="trungBinh_dsThuong_tinhDung" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.001"/>
+  <testcase name="trungBinh_dsThuong_tinhDung" classname="vn.edu.vhu.ltdd.a14test.DiemUtilTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
